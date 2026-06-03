@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Stopwatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Background shapes for glassmorphism -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        
+        <main class="stopwatch-card glass">
+            <header>
+                <h1>Chrono</h1>
+                <p class="subtitle">Precision Stopwatch</p>
+            </header>
+
+            <div class="display-container">
+                <div class="time-display" id="time-display">
+                    <span id="min">00</span><span class="colon">:</span><span id="sec">00</span><span class="dot">.</span><span id="ms">00</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-secondary" id="btn-lap-reset">Lap</button>
+                <button class="btn btn-primary" id="btn-start-stop">Start</button>
+            </div>
+
+            <div class="laps-container">
+                <div class="laps-header">
+                    <span>Lap</span>
+                    <span>Lap Time</span>
+                    <span>Total Time</span>
+                </div>
+                <ul class="laps-list" id="laps-list">
+                    <!-- Lap items will be injected here -->
+                </ul>
+            </div>
+            
+            <div class="keyboard-hints">
+                <p>Space: Start/Stop | Enter: Lap | Backspace: Reset</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
